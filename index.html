@@ -1,0 +1,101 @@
+﻿<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="單頁個人自我介紹電子名片">
+  <title data-i18n="metaTitle">孫芸芸 | 個人電子名片</title>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header" data-animate="drop">
+    <a class="brand" href="#home" aria-label="Back to top">
+      <span class="brand-mark">YY</span>
+      <span data-i18n="brandName">孫芸芸</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="#about" data-i18n="navAbout">關於</a>
+      <a href="#works" data-i18n="navWorks">事蹟</a>
+      <a href="#contact" data-i18n="navContact">聯絡</a>
+    </nav>
+    <div class="toolbar" aria-label="Preferences">
+      <button class="icon-button" id="theme-toggle" type="button" aria-label="切換深淺色主題" title="Theme"><span class="sun"></span><span class="moon"></span></button>
+      <button class="lang-switch" id="lang-toggle" type="button" aria-label="切換語言"><span data-lang-label>EN</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-orbit" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="hero-content">
+        <p class="eyebrow reveal" data-i18n="heroEyebrow">醫學檢驗 / 生物技術 / 生命科學</p>
+        <h1 class="hero-title reveal"><span data-i18n="heroTitleA">你好，我是</span><strong data-i18n="heroName">孫芸芸</strong></h1>
+        <p class="hero-copy reveal" data-i18n="heroCopy">就讀台北醫學大學醫學檢驗暨生物技術學系，對臨床檢驗、分子生物與精準醫療充滿好奇。喜歡把科學知識整理成清楚、有溫度的故事。</p>
+        <div class="hero-actions reveal">
+          <a class="button primary magnetic" href="#contact" data-i18n="heroCta">聯絡我</a>
+          <a class="button secondary magnetic" href="#works" data-i18n="heroSecondary">查看事蹟</a>
+        </div>
+      </div>
+      <aside class="profile-panel reveal" aria-label="Profile summary">
+        <div class="profile-photo" aria-hidden="true"><span>YY</span></div>
+        <div class="profile-grid">
+          <div><span data-i18n="statRole">目前身份</span><strong data-i18n="statRoleValue">醫檢生技系學生</strong></div>
+          <div><span data-i18n="statLocation">就讀學校</span><strong data-i18n="statLocationValue">台北醫學大學</strong></div>
+          <div><span data-i18n="statFocus">主修領域</span><strong data-i18n="statFocusValue">醫學檢驗</strong></div>
+          <div><span data-i18n="statCoffee">興趣</span><strong data-i18n="statCoffeeValue">生物科技</strong></div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="marquee-band" aria-label="Highlights">
+      <div class="marquee-track">
+        <span data-i18n="marqueeOne">臨床檢驗</span><span>Motion UI</span><span data-i18n="marqueeTwo">分子生物</span><span data-i18n="marqueeThree">生物技術</span><span>Creative Coding</span><span data-i18n="marqueeFour">精準醫療</span>
+      </div>
+    </section>
+
+    <section class="section split-section" id="about">
+      <div class="section-heading reveal"><p class="eyebrow" data-i18n="aboutEyebrow">About me</p><h2 data-i18n="aboutTitle">關於我</h2></div>
+      <div class="about-copy reveal">
+        <p data-i18n="aboutTextA">我叫孫芸芸，目前就讀台北醫學大學醫學檢驗暨生物技術學系。喜歡探索人體、微生物與檢驗數據之間的關係，也重視細心、邏輯與團隊合作。</p>
+        <p data-i18n="aboutTextB">近期在做個人生物技術、資料視覺化儀表板，以及能在手機上保持細緻體驗的互動頁面。</p>
+      </div>
+    </section>
+
+    <section class="section" id="works">
+      <div class="section-heading reveal"><p class="eyebrow" data-i18n="worksEyebrow">Milestones</p><h2 data-i18n="worksTitle">事蹟與亮點</h2></div>
+      <div class="timeline">
+        <article class="timeline-card reveal"><span class="year">2026</span><h3 data-i18n="workOneTitle">完成醫檢基礎實驗訓練</h3><p data-i18n="workOneText">熟悉基礎實驗安全、檢體處理觀念與實驗紀錄整理，培養穩定且細緻的操作習慣。</p></article>
+        <article class="timeline-card reveal"><span class="year">2025</span><h3 data-i18n="workTwoTitle">參與生物技術專題討論</h3><p data-i18n="workTwoText">閱讀分子生物與臨床檢驗相關資料，練習把專業概念轉化成清楚簡報與團隊討論。</p></article>
+        <article class="timeline-card reveal"><span class="year">2024</span><h3 data-i18n="workThreeTitle">投入校園與志工活動</h3><p data-i18n="workThreeText">透過服務與社團活動培養溝通能力，也學習在忙碌課業中維持自律與好奇心。</p></article>
+      </div>
+    </section>
+
+    <section class="section skill-section">
+      <div class="section-heading reveal"><p class="eyebrow" data-i18n="skillsEyebrow">Toolkit</p><h2 data-i18n="skillsTitle">我正在累積的能力</h2></div>
+      <div class="skill-cloud" aria-label="Skills">
+        <span class="skill-pill reveal">HTML</span><span class="skill-pill reveal">CSS</span><span class="skill-pill reveal">JavaScript</span><span class="skill-pill reveal">GSAP</span><span class="skill-pill reveal">Figma</span><span class="skill-pill reveal">UX Research</span><span class="skill-pill reveal">Branding</span><span class="skill-pill reveal">Photography</span>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-card reveal">
+        <div><p class="eyebrow" data-i18n="contactEyebrow">Contact</p><h2 data-i18n="contactTitle">歡迎和我聯絡</h2><p data-i18n="contactText">歡迎交流醫學檢驗、生物技術、學習經驗，或任何關於大學生活與未來規劃的想法。</p></div>
+        <div class="contact-links">
+          <a class="contact-link magnetic" href="mailto:yunyun.sun@example.com"><span>Email</span><strong>yunyun.sun@example.com</strong></a>
+          <a class="contact-link magnetic" href="https://www.linkedin.com/" target="_blank" rel="noreferrer"><span>LinkedIn</span><strong>@yunyun-sun</strong></a>
+          <a class="contact-link magnetic" href="https://www.instagram.com/" target="_blank" rel="noreferrer"><span>Instagram</span><strong>@yunyun.lab</strong></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span data-i18n="footerText">© 2026 孫芸芸。以原生 HTML / CSS / JavaScript 製作。</span></footer>
+</body>
+</html>
+
